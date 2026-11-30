@@ -23,4 +23,3 @@ I build data pipelines and I'm looking for a **Data Engineering internship (PFE)
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/assmaa-azaroual)
-[Email](mailto:assmaaazaroual@gmail.com)
